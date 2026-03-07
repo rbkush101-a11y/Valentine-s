@@ -76,7 +76,7 @@ export default function Memories() {
   const displayMemories = (memories && memories.length > 0) ? memories : [
     {
       id: 1,
-      url: "https://res.cloudinary.com/dsdk5wzpk/image/upload/v1771066250/1771064972089_ovaern_fd051e.jpg",
+      url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80",
       type: "image",
       caption: "The way you smile",
       date: "Always",
